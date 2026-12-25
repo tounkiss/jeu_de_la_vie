@@ -1,0 +1,8 @@
+# Fichiers compilés
+*.o
+*.exe
+jeu_vie
+
+# Dossiers créés par Code::Blocks
+bin/
+obj/
